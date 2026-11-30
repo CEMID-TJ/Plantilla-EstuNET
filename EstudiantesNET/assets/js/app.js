@@ -8,7 +8,7 @@
 
   /* Versión de la plantilla. Se usa para invalidar caché de HTML, CSS y JS
      mientras el diseño está en desarrollo. */
-  const BUILD = "20261201-28";
+  const BUILD = "20261201-32";
 
   const PAGES = {
     inicio: { title: "Inicio", subtitle: "Resumen académico y administrativo · Periodo 2026", role: "Estudiante" },
