@@ -37,11 +37,11 @@ El sistema visual principal está en `assets/css/styles.css` y las interacciones
 
 ### Vistas de componentes
 
-- `modal-carnet.html`
-- `modal-firma.html`
-- `modal-pago.html`
+- `carnet/modal-carnet.html`
+- `carnet/modal-firma.html`
+- `carnet/modal-pago.html`
 
-Son vistas aisladas para revisar el diseño de los modales. En las páginas principales los modales se abren como capas sobre el contenido. El carnet giratorio está disponible de dos formas: en `modal-carnet.html` (vista aislada) y desde `carnet.html`, donde la tarjeta abre la modal interactiva; al pasar el mouse (o al enfocarla con el teclado) se oscurece y muestra «Ver carnet completo». En ambos casos el carnet se gira con un clic (o con `Enter`/`Espacio` si tiene el foco) para ver su reverso; el giro usa transformaciones 3D de CSS y no requiere librerías externas.
+Son vistas aisladas para revisar el diseño de los modales y las animaciones del carnet. Están agrupadas en la carpeta `carnet/` para separar los componentes interactivos de las vistas principales. En las páginas principales los modales se abren como capas sobre el contenido. El carnet giratorio está disponible de dos formas: en `carnet/modal-carnet.html` (vista aislada) y desde `carnet.html`, donde la tarjeta abre la modal interactiva; al pasar el mouse (o al enfocarla con el teclado) se oscurece y muestra «Ver carnet completo». En ambos casos el carnet se gira con un clic (o con `Enter`/`Espacio` si tiene el foco) para ver su reverso; el giro usa transformaciones 3D de CSS y no requiere librerías externas.
 
 ## Qué incluye
 
@@ -146,9 +146,10 @@ EstudiantesNET/
 ├── cuenta.html
 ├── matricula.html
 ├── carnet.html
-├── modal-carnet.html
-├── modal-firma.html
-├── modal-pago.html
+├── carnet/
+│   ├── modal-carnet.html
+│   ├── modal-firma.html
+│   └── modal-pago.html
 ├── EstuHome.php
 ├── EstuInformacion.php
 ├── EstuConsultaAcademica.php

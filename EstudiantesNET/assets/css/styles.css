@@ -310,11 +310,11 @@ img { max-width: 100%; display: block; }
 }
 .nav-link:hover { background: var(--surface-soft); color: var(--ink); }
 .nav-link.is-active {
-  background: var(--accent-soft);
-  box-shadow: inset 3px 0 0 var(--accent);
-  color: var(--accent);
-  font-weight: 650;
+  background: var(--line-soft);
+  color: var(--ink);
+  font-weight: 600;
 }
+.nav-link.is-active .ph { color: var(--accent); }
 .nav-link .ph {
   width: 18px;
   font-size: 18px;
@@ -469,10 +469,10 @@ body.has-pagination .mobile-nav-fab { bottom: calc(100px + env(safe-area-inset-b
 .mobile-nav-link .ph { width: 22px; font-size: 22px; text-align: center; flex: 0 0 22px; }
 .mobile-nav-link:hover { background: var(--surface-soft); color: var(--ink); }
 .mobile-nav-link.is-active {
-  border-color: #c7d8f7;
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: var(--line-soft);
+  color: var(--ink);
 }
+.mobile-nav-link.is-active .ph { color: var(--accent); }
 .mobile-nav-badge {
   margin-left: auto;
   padding: 2px 8px;
